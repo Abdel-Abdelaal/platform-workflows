@@ -16,7 +16,7 @@ dev = [
     "pytest-cov>=7.1",
     "ruff>=0.17.5",
     "pyright>=1.1.414",
-    "types-pyyaml>=6.0.12.20261103",
+    "types-pyyaml>=6.0.12.20261113",
     "pre-commit==4.7.0",
 ]
 
