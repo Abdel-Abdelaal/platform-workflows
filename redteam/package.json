@@ -4,7 +4,7 @@
   "private": true,
   "description": "Locked promptfoo for the AI red-team suite; installed only by the red-team job",
   "devDependencies": {
-    "promptfoo": "0.124.1"
+    "promptfoo": "0.127.0"
   },
   "overrides": {
     "@hono/node-server": "2.1.5",
